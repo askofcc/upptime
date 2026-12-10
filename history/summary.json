@@ -5,23 +5,24 @@
     "icon": "https://icons.duckduckgo.com/ip3/uptime.ma.edu.kg.ico",
     "slug": "ma-education",
     "status": "down",
-    "uptime": "99.27%",
-    "uptimeDay": "86.48%",
-    "uptimeWeek": "98.07%",
-    "uptimeMonth": "99.56%",
-    "uptimeYear": "99.27%",
-    "time": 1038,
-    "timeDay": 19533,
-    "timeWeek": 3228,
-    "timeMonth": 1555,
-    "timeYear": 1038,
+    "uptime": "98.66%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "81.87%",
+    "uptimeMonth": "95.83%",
+    "uptimeYear": "98.66%",
+    "time": 1033,
+    "timeDay": 97,
+    "timeWeek": 3105,
+    "timeMonth": 1534,
+    "timeYear": 1033,
     "dailyMinutesDown": {
       "2026-06-11": 607,
       "2026-06-10": 612,
       "2026-07-17": 86,
       "2026-08-25": 165,
       "2026-08-24": 236,
-      "2026-12-09": 195
+      "2026-12-10": 839,
+      "2026-12-09": 988
     }
   }
 ]
